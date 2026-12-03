@@ -1,5 +1,7 @@
 # Gestion de Projets Agile — API Spring Boot
 
+![CI](https://github.com/sanaa-code01/gestion-projets-agile/actions/workflows/ci.yml/badge.svg)
+
 Application de gestion de projets Agile : Product Backlog, Epics, User Stories priorisées (MoSCoW, Valeur/Effort, WSJF), Sprints, Tasks, affectation des développeurs, burndown chart et tableaux de bord.
 
 - Java 17, Spring Boot 4, Spring Data JPA, Spring Security + JWT, MySQL (H2 pour les tests)
@@ -24,6 +26,22 @@ export JWT_SECRET=$(openssl rand -base64 48)   # en production
 ```
 
 Sous Windows : `mvnw.cmd test` puis `mvnw.cmd spring-boot:run`.
+
+## Lancer avec Docker (sans installer MySQL)
+
+Prérequis : Docker Desktop démarré.
+
+```bash
+docker compose up --build
+```
+
+L'API et MySQL démarrent ensemble. Swagger : http://localhost:8081/swagger-ui.html
+Arrêter : `Ctrl + C`, puis `docker compose down`.
+
+## Intégration continue
+
+À chaque `git push`, GitHub Actions compile le projet, lance tous les tests et construit l'image Docker
+(fichier `.github/workflows/ci.yml`). Le badge en haut de cette page indique le résultat.
 
 ## Guide utilisateur
 
