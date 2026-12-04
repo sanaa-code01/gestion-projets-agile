@@ -1,5 +1,9 @@
 # Gestion de Projets Agile — API Spring Boot
 
+> Projet réalisé en 4e année du cycle ingénieur (ENSA Agadir, 2025–2026), puis amélioré
+> (design patterns, principes SOLID) et publié sur GitHub en 2026.
+
+
 ![CI](https://github.com/sanaa-code01/gestion-projets-agile/actions/workflows/ci.yml/badge.svg)
 
 Application de gestion de projets Agile : Product Backlog, Epics, User Stories priorisées (MoSCoW, Valeur/Effort, WSJF), Sprints, Tasks, affectation des développeurs, burndown chart et tableaux de bord.
